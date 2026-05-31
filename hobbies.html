@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Hobby Survey</title>
+</head>
+<body>
+
+  <h1>Hobby & Interest Survey</h1>
+
+  <form >
+
+    <!-- Name input -->
+    <h3>Your Name:</h3>
+    <input type="text" name="name" required>
+    <br><br>
+
+    <!-- Hobby with datalist -->
+    <h3>Your Main Hobby:</h3>
+    <input type="text" name="hobby" list="hobby-suggestions">
+    <datalist id="hobby-suggestions">
+      <option value="Reading"></option>
+      <option value="Gardening"></option>
+      <option value="Cooking"></option>
+      <option value="Photography"></option>
+      <option value="Traveling"></option>
+    </datalist>
+    <br><br>
+
+    <!-- Experience level radio -->
+    <h3>Experience Level:</h3>
+    <input type="radio" name="experience" value="Beginner"> Beginner<br>
+    <input type="radio" name="experience" value="Intermediate"> Intermediate<br>
+    <input type="radio" name="experience" value="Advanced"> Advanced<br><br>
+
+    <!-- Textarea -->
+    <h3>Tell us more about your hobby:</h3>
+    <textarea name="details" rows="4" placeholder="Tell us more about your hobby..."></textarea>
+    <br><br>
+
+    <!-- Submit button -->
+    <button type="submit">Submit</button>
+  </form>
+
+</body>
+</html>
